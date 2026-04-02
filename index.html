@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tasks</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#111827" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Tasks</h1>
+
+  <!-- Tabs -->
+  <div id="tabs">
+    <div class="tab active" data-tab="today">Today</div>
+    <div class="tab" data-tab="later">Later</div>
+  </div>
+
+  <!-- Add Row -->
+  <div id="task-input-row">
+    <input id="new-task-text" type="text" placeholder="New task…" />
+    <label style="font-size: 0.75rem; display: flex; align-items: center; gap: 4px;">
+      <input id="recurring-checkbox" type="checkbox" />
+      Recurring
+    </label>
+    <button id="add-task-btn">Add</button>
+  </div>
+
+  <!-- Task Lists -->
+  <div id="today-list" class="task-list"></div>
+  <div id="later-list" class="task-list hidden"></div>
+
+  <!-- Gradient Divider -->
+  <div id="completed-divider"></div>
+
+  <!-- Completed Section -->
+  <div id="completed-header">▶ Completed (0)</div>
+  <div id="completed-list"></div>
+
+  <!-- SortableJS -->
+  <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
+
+  <!-- App Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
